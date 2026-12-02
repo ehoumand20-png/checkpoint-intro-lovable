@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ehouman David — Développeur Frontend</title>
+    <meta
+      name="description"
+      content="Ehouman David, développeur frontend débutant passionné par le web, les interfaces et la résolution de problèmes."
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Amélioration manuelle : police personnalisée et espacement général */
+      body {
+        font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+        letter-spacing: 0.4px;
+        background-color: #0b0f19;
+        color: #f8fafc;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 48px 28px;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      .glow-top {
+        position: fixed;
+        top: -120px;
+        right: -120px;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        background: rgba(59, 130, 246, 0.18);
+        filter: blur(80px);
+        pointer-events: none;
+      }
+
+      .glow-bottom {
+        position: fixed;
+        bottom: -140px;
+        left: -100px;
+        width: 380px;
+        height: 380px;
+        border-radius: 50%;
+        background: rgba(16, 185, 129, 0.14);
+        filter: blur(80px);
+        pointer-events: none;
+      }
+
+      .hero-section {
+        position: relative;
+        max-width: 820px;
+        width: 100%;
+        padding: 40px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        border: 1px solid rgba(148, 163, 184, 0.25);
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: #94a3b8;
+      }
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background-color: #3b82f6;
+      }
+
+      h1 {
+        font-size: clamp(2.8rem, 7vw, 5.2rem);
+        line-height: 0.98;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      h1 span {
+        color: #3b82f6;
+      }
+
+      .description {
+        max-width: 660px;
+        font-size: 1.1rem;
+        line-height: 1.75;
+        color: #cbd5e1;
+      }
+
+      .passions {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .passions li {
+        padding: 9px 16px;
+        border-radius: 8px;
+        background-color: rgba(30, 41, 59, 0.85);
+        border: 1px solid rgba(148, 163, 184, 0.18);
+        color: #e2e8f0;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .btn-projets {
+        margin-top: 12px;
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 16px 32px;
+        border-radius: 999px;
+        background-color: #3b82f6;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 700;
+        box-shadow: 0 12px 28px rgba(59, 130, 246, 0.35);
+      }
+
+      .btn-projets:hover {
+        background-color: #2563eb;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="glow-top" aria-hidden="true"></div>
+    <div class="glow-bottom" aria-hidden="true"></div>
+
+    <main class="hero-section">
+      <p class="badge">
+        <span class="dot" aria-hidden="true"></span>
+        Développeur frontend en devenir
+      </p>
+
+      <h1>Ehouman <span>David</span></h1>
+
+      <p class="description">
+        Développeur frontend débutant, je transforme des idées en interfaces claires et agréables.
+        Mon objectif : devenir un développeur frontend accompli, qui crée des expériences web utiles et soignées.
+      </p>
+
+      <ul class="passions">
+        <li>Développement web</li>
+        <li>Interface utilisateur</li>
+        <li>Résolution de problèmes</li>
+      </ul>
+
+      <a href="#projets" class="btn-projets">
+        Voir mes projets <span aria-hidden="true">→</span>
+      </a>
+    </main>
+  </body>
+</html>
